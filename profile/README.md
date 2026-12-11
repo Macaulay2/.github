@@ -73,7 +73,6 @@ The following repositories contain independent tools, language grammars, etc.
 |----------------------------|--------------------------------------------|
 | [homebrew-tap]             | Source for [Homebrew] binary distributions |
 | [M2-emacs]                 | Major mode for Emacs and Aquamacs          |
-| [M2-merge]                 | Tool for running M2 code embedded in TeX   |
 | [language-Macaulay2]       | Language grammar for [linguist]            |
 | [vscode-Macaulay2]         | Extension for [VSCode]                     |
 | [InteractiveShell]         | Web app for interactive command-line tools |
@@ -81,6 +80,7 @@ The following repositories contain independent tools, language grammars, etc.
 | [Macaulay2-Jupyter-Kernel] | Kernel for [Jupyter]                       |
 | [Macaulay2-Projects]       | (not maintained)                           |
 | [Macaulay2.github.io]      | (not maintained)                           |
+| [M2-merge]                 | (not maintained)                           |
 | [.github]                  | Source for this profile page               |
 
 [Workshop-2027-Auburn]: https://github.com/Macaulay2/Workshop-2027-Auburn
